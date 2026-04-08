@@ -1,0 +1,9 @@
+function isInsideGeofence(position, center, radius) {
+    const distance = calculateDistance(
+        position.coords.latitude,
+        position.coords.longitude,
+        center.lat,
+        center.lng
+    );
+    return distance <= radius;
+}
